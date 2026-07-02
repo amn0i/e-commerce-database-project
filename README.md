@@ -2,6 +2,7 @@
 MySQL database project for a clinic management system.
 # E-Commerce Inventory and Order Management System
 
+
 ## Overview
 This project presents the design and implementation of a MySQL database for an e-commerce inventory and order management system. It was developed as part of a university database course.
 
